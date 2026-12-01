@@ -60,13 +60,14 @@ Every delivery is checked before it is processed:
 ### How fast presses arrive
 
 FluentPet has a press only once the Base reports it, so the webhook can
-deliver a press no sooner than that. Presses reach Home Assistant within
-seconds when the Base is plugged in and runs firmware 1.1.0 or newer: it stays
-connected and reports presses as they happen. Firmware 1.1.1 or newer also
-reports repeat presses of the same Button as they happen. A Base on battery
-wakes, reports and sleeps again, so it reports presses in batches and the
-press event can lag by minutes. A press that arrives in a batch keeps the time
-it happened in its `occurred_at` attribute; see [Press event
+deliver a press no sooner than that. Presses reach Home Assistant within a
+few seconds when the Base is plugged in and runs firmware 1.1.0 or newer: it
+stays connected and reports presses as they happen. Firmware 1.1.1 or newer
+also reports repeat presses of the same Button as they happen. A Base on
+battery connects to report a press, so the press arrives about 10 to 15
+seconds later. When the Base cannot connect, it reports presses the next time
+it connects, which can be minutes or hours later. A press that arrives late
+keeps the time it happened in its `occurred_at` attribute; see [Press event
 entity](entities.md#press-event-entity). The Base device shows both: its Power
 sensor is `on` while it runs plugged in, and its device page shows the
 firmware version (empty while FluentPet has no report yet, or when the build

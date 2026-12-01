@@ -40,10 +40,10 @@ Supported devices: the FluentPet Connect Base and FluentPet Connect Buttons.
   reachable from the internet. Without either, the integration polls FluentPet
   at the refresh interval.
 - Recommended for instant presses, with push updates: a Base that is plugged
-  in and runs firmware 1.1.0 or newer (1.1.1 or newer to also get repeat
-  presses of the same Button), which reports presses within seconds. A
-  Base on battery reports presses in batches, so the press event can lag by
-  minutes.
+  in and runs firmware 1.1.0 or newer, which reports presses within a few
+  seconds. On battery, presses arrive about 10 to 15 seconds later. A Base
+  that cannot connect reports presses when it next connects, which can be
+  minutes or hours later.
 
 ## Installation
 
@@ -153,8 +153,8 @@ or add `custom_components.fluentpet: debug` under `logger: logs:` in
 `configuration.yaml` and restart. To download diagnostics, open
 **Settings > Devices & services > FluentPet Connect**, then the menu of the
 entry, **Download diagnostics**. Tokens, secrets, URLs, names, serial numbers
-and email addresses are among the redacted values. For setup errors, late or
-batched presses, repair issues and unavailable sensors, see
+and email addresses are among the redacted values. For setup errors, late
+presses, repair issues and unavailable sensors, see
 [Troubleshooting](docs/troubleshooting.md).
 
 ## Removal

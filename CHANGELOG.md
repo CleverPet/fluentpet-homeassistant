@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+- Documentation: a Base on battery reports a press about 10 to 15 seconds
+  later, not in batches minutes later. A Base that cannot connect reports
+  presses when it next connects, which can be minutes or hours later. A
+  plugged in Base on firmware 1.1.0 or newer reports presses within a few
+  seconds.
+
 ## 0.1.1
 
 - Install from the Home Assistant Marketplace on Home Assistant 2026.11 or

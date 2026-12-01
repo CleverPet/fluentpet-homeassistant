@@ -31,16 +31,16 @@ Then reload the integration and check `webhook.active` again.
 FluentPet has a press only once the Base reports it. A Base on battery
 reports a press about 10 to 15 seconds later. When the Base cannot connect,
 it reports presses the next time it connects, which can be minutes or hours
-later; check the internet connection of the Base. A Base reports presses as
-they happen only when it is plugged in and runs firmware 1.1.0 or newer.
-Check the Base device: its Power sensor shows
+later. A Base reports presses as they happen only when it is plugged in and
+runs firmware 1.1.0 or newer. Check the Base device: its Power sensor shows
 whether it is plugged in, and its device page shows the firmware version
 (empty while FluentPet has no report yet, or when the build is not a
 published release; see
 [Devices and entities](entities.md#devices-and-entities)).
 Plug the Base in and update it to firmware 1.1.0 or newer (1.1.1 or newer to
 also get repeat presses of the same Button), and presses reach Home
-Assistant within a few seconds. See
+Assistant within a few seconds. If presses are minutes or hours late, check
+the internet connection of the Base. See
 [How fast presses arrive](how-data-updates.md#how-fast-presses-arrive).
 
 **A repair issue says the FluentPet webhook is disabled.** See

@@ -5,9 +5,9 @@ All notable changes to this project are documented in this file.
 ## Unreleased
 
 - Documentation: a Base on battery reports a press about 10 to 15 seconds
-  later, not in batches minutes later. Presses arrive minutes or hours late
-  only when the Base cannot connect; it reports them the next time it
-  connects. A Base that is plugged in and runs firmware 1.1.0 or newer reports
+  later, not in batches minutes later. When the Base cannot connect, it
+  reports presses the next time it connects, which can be minutes or hours
+  later. A Base that is plugged in and runs firmware 1.1.0 or newer reports
   presses within a few seconds.
 
 ## 0.1.1

@@ -40,11 +40,10 @@ Supported devices: the FluentPet Connect Base and FluentPet Connect Buttons.
   reachable from the internet. Without either, the integration polls FluentPet
   at the refresh interval.
 - Recommended for instant presses, with push updates: a Base that is plugged
-  in and runs firmware 1.1.0 or newer (1.1.1 or newer to also get repeat
-  presses of the same Button), which reports presses within a few seconds. A
-  Base on battery reports presses about 10 to 15 seconds later. When it cannot
-  connect, it reports them the next time it connects, which can be minutes or
-  hours later.
+  in and runs firmware 1.1.0 or newer, which reports presses within a few
+  seconds. On battery, presses arrive about 10 to 15 seconds later. A Base
+  that cannot connect reports presses when it next connects, which can be
+  minutes or hours later.
 
 ## Installation
 
